@@ -48,4 +48,6 @@ Instrumentator().instrument(app).expose(app)
 
 from app.interior.interface.controller.ar_controller import router as ar_router
 
+import utils.transport
+import utils.session
 app.include_router(ar_router)
