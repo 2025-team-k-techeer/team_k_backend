@@ -52,7 +52,6 @@ venv/
 ENV/
 env/
 .venv/
-.env
 
 # PyInstaller
 *.manifest
@@ -79,3 +78,5 @@ coverage.xml
 
 # macOS
 .DS_Store
+config.bat
+node_modules
